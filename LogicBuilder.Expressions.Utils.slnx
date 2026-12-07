@@ -4,6 +4,7 @@
     <File Path=".github/workflows/ci.yml" />
     <File Path=".github/workflows/release.yml" />
     <File Path="CHANGELOG.md" />
+    <File Path="global.json" />
   </Folder>
   <Project Path="LogicBuilder.Expressions.Utils.Tests/LogicBuilder.Expressions.Utils.Tests.csproj" />
   <Project Path="LogicBuilder.Expressions.Utils/LogicBuilder.Expressions.Utils.csproj" />
