@@ -1,3 +1,4 @@
+* 2027-01-01 - AB#302: Remove CustomMethodOperator for safety.
 * 2026-12-07 - AB#286: Upgrade test project and workflows to use .NET 11.
 * 2026-07-02 - AB#173: Reset coverlet.msbuild version.
 * 2026-07-02 - AB#173: Referencing LogicBuilder.Structures.latest.
