@@ -9287,4 +9287,17 @@ namespace LogicBuilder.Expressions.Utils.Tests
             return str.PadRight(width);
         }
     }
+
+    public class CustomMethodOperator(MethodInfo methodInfo, IExpressionPart[] args) : IExpressionPart
+    {
+        public MethodInfo MethodInfo { get; } = methodInfo;
+        public IExpressionPart[] Args { get; } = args;
+
+        public Expression Build() => Build(Args.Select(arg => arg.Build()));
+
+        private MethodCallExpression Build(IEnumerable<Expression> arguments)
+            => MethodInfo.IsStatic
+                ? Expression.Call(MethodInfo, arguments)
+                : Expression.Call(arguments.First(), MethodInfo, arguments.Skip(1));
+    }
 }
