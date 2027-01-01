@@ -9295,7 +9295,7 @@ namespace LogicBuilder.Expressions.Utils.Tests
 
         public Expression Build() => Build(Args.Select(arg => arg.Build()));
 
-        private Expression Build(IEnumerable<Expression> arguments)
+        private MethodCallExpression Build(IEnumerable<Expression> arguments)
             => MethodInfo.IsStatic
                 ? Expression.Call(MethodInfo, arguments)
                 : Expression.Call(arguments.First(), MethodInfo, arguments.Skip(1));
